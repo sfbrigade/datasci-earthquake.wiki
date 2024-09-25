@@ -3,8 +3,8 @@
 [Getting Started](./Getting-Started)
 
 [Architecture](./Architecture)
-  - [FastAPI](./FastAPI)
-  - [Next.js](./Next.js)
-  - [SQLAlchemy](./SQLAlchemy)
+  - [Backend (FastAPI)](./Backend)
+  - [Frontend (Next.js)](./Frontend)
+  - [Database (SQLAlchemy)](./Database)
   
 [Datasets](./Datasets)
