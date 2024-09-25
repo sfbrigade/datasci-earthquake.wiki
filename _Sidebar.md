@@ -3,8 +3,9 @@
 [Getting Started](./Getting-Started)
 
 [Architecture](./Architecture)
-  - [FastAPI Overview](./FastAPI-Overview)
-  - [SQLAlchemy Models](./SQLAlchemy-Models)
-  - [Next.js Components](./Next.js-Components)
+  - [Backend (FastAPI)](./FastAPI)
+  - [Frontend (Next.js)](./Next.js)
+  - [Database (SQLAlchemy)](./SQLAlchemy)
+
 
 [Datasets](./Datasets)
