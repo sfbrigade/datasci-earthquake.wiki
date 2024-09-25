@@ -1,9 +1,9 @@
-## Backend
-[FastAPI](./FastAPI)
+## Backend (FastAPI)
+* API endpoints structure
+* Dependency injection and request/response models
+* Async functions and performance tips
 
-## Frontend
-[Next.js](./Next.js)
+## Frontend (Next.js)
 
-## Database
-[SQLAlchemy](./SQLAlchemy)
+## Database (SQLAlchemy)
 
