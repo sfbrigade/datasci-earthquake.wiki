@@ -24,4 +24,4 @@ A simple website to help a user determine if an SF address is a soft-story prope
     * [Analysis Neighborhoods](https://data.sfgov.org/-/Analysis-Neighborhoods/j2bu-swwd/about_data) 
 
 * Data sources from Conservation.ca.gov (State of CA Department of Conservation
-    *[California Tsunami Maps](https://www.conservation.ca.gov/cgs/tsunami/maps)
+    * [California Tsunami Maps](https://www.conservation.ca.gov/cgs/tsunami/maps)
