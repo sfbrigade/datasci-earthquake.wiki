@@ -2,7 +2,7 @@
 
 ## Project Description
 
-A simple website to help a user determine if an SF address is a soft-story property.
+A simple website to help a user determine if an SF address is in a series of seismic risk categories, and refer them to safety resources accordingly.
 
 ### Features
 * A map of San Francisco showing seismic hazard zones, tsunami risk zones, and potentially showing soft story properties, landslide risk zones, and liquefaction risk zones.
