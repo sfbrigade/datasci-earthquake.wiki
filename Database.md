@@ -1,17 +1,5 @@
 ## QuakeSafe Data Tables
-Quotes in description denotes text used by data source e.g. SFData
-
-### neighborhoods
-
-| Column Name      | Data Type                      | Constraints       | Description                                                |
-|------------------|--------------------------------|-------------------|------------------------------------------------------------|
-| identifier       | integer                        | Primary Key       |                                                            |
-| neighborhood            | varchar                        |                   | Neighborhood name.                                          |
-| geometry         | geometry(multipolygon, 4326)   |                   | Defines neighborhood boundaries as multipolygon. geometries. |
-| update_timestamp | timestamp                      |                   | Timestamp of data load on our database.                                                           |
-
-
----
+* Quotes in description denotes text used by data source e.g. SFData
 
 
 ### soft_story_properties
@@ -106,3 +94,14 @@ All data of the Landslide Susceptibility Hazards Zones table from SFData. Contai
 
 ---
 
+### neighborhoods
+
+| Column Name      | Data Type                      | Constraints       | Description                                                |
+|------------------|--------------------------------|-------------------|------------------------------------------------------------|
+| identifier       | integer                        | Primary Key       |                                                            |
+| neighborhood            | varchar                        |                   | Neighborhood name.                                          |
+| geometry         | geometry(multipolygon, 4326)   |                   | Defines neighborhood boundaries as multipolygon. geometries. |
+| update_timestamp | timestamp                      |                   | Timestamp of data load on our database.                                                           |
+
+
+---
