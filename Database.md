@@ -72,7 +72,7 @@ Geometry data is ingested from conservation.ca.gov as PolygonZ but should be sto
 
 
 ### liquefaction_zones
-All data of the Liquefaction Zones table from SFData. Contains multipolygon geometries defining soil liquefaction zones as High (H) or Very High (VH) susceptibility.
+All data of the Soil Liquefaction Hazard Zone table from SFData. Contains multipolygon geometries defining soil liquefaction zones as High (H) or Very High (VH) susceptibility.
 
 | Column Name      | Data Type                      | Constraints       | Description                                                |
 |------------------|--------------------------------|-------------------|------------------------------------------------------------|
