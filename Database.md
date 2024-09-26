@@ -28,8 +28,7 @@ All data of the Soft Story table from SFData. Contains point geometries for prop
 | tier             | integer                        |                   | "Properties identified under Mandatory Soft Story Program have been divided into four tiers" representing different types of buildings (e.g. Tier 2 "Buildings containing 15 or more dwelling units, except for buildings assigned to Tier I or Tier IV".                                       |
 | status           | varchar                        |                   | Current compliance status.                                             |
 | bos_district     | integer                        |                   | "Board of Supervisors district number"                              |
-| point            | geometry(point, 4326)          |                   | "Latitude and longitude for mapping on the platform", property point geometry.  
-|
+| point            | geometry(point, 4326)          |                   | "Latitude and longitude for mapping on the platform", property point geometry.                               |
 | sfdata_as_of     | timestamp                      |                   | Timestamp of data collection by SFData.                               |
 | sfdata_loaded_at | timestamp                      |                   | Timestamp of data load by SFData.                                     |
 | update_timestamp | timestamp                      |                   | Timestamp of data load on our database.                                                           |
