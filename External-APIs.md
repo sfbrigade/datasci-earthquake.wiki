@@ -17,5 +17,10 @@ API Documentation: [https://dev.socrata.com/foundry/data.sfgov.org/j2bu-swwd](ht
 The .shp file is converted into a geojson. Since this is only updated every several years we can preprocess the geojson in our code one time (convert to geojson and crop to SF) or use an already preprocessed geojson. 
 
 ## OpenCage
+* API Documentation: [https://opencagedata.com/api](https://opencagedata.com/api)
+* We are temporarily using a personal API key and will need an app key.
 
+## TBD: 
+* Confirm with Chase that we are using most up to date tsunami data
+* Request app API key for OpenCage using app email 
 
