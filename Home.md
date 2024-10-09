@@ -12,7 +12,8 @@ A simple website to help a user determine if an SF address is in a series of sei
 ## Tech Stack
 * Frontend: Next.js
 * Backend: FastAPI
-* Database: SQLAlchemy
+* Database: Postgresql
+* ORM: SQLAlchemy
 
 
 ## Open Datasets
@@ -25,3 +26,10 @@ A simple website to help a user determine if an SF address is in a series of sei
 
 * Data sources from Conservation.ca.gov (State of CA Department of Conservation
     * [California Tsunami Maps](https://www.conservation.ca.gov/cgs/tsunami/maps)
+
+## Onboarding References
+* [Slack channel](https://app.slack.com/client/T0431NL8C/C079Z8M1TNE)
+* [Project Definition Document](https://docs.google.com/document/d/1QJTAgNMkZlJd7JTGNvtOI8I_-XSd1kbUj5pJtvLD2_o/edit)
+* [Kanban Board](https://github.com/orgs/sfbrigade/projects/13/views/8)
+* [Eng Brainstorming Board](https://excalidraw.com/#room=021337e60c34957b91f9,IwCMK85uKlHFwT6h5Fg_pA)
+
