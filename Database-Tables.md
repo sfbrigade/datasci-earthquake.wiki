@@ -104,3 +104,5 @@ All data of the Landslide Susceptibility Hazards Zones table from SFData. Contai
 
 
 ---
+## Visual Data Model
+![Data Model](https://github.com/agennadi/QS/blob/main/Data%20model%2010%2011.png)
