@@ -1,14 +1,5 @@
 # Overview
 
-## Project Description
-
-A simple website to help a user determine if an SF address is in a series of seismic risk categories, and refer them to safety resources accordingly.
-
-### Features
-* A map of San Francisco showing seismic hazard zones, tsunami risk zones, and potentially showing soft story properties, landslide risk zones, and liquefaction risk zones.
-* A search function where users can search a SF address and determine whether their address is a soft-story property, whether that property is compliant with SF regulations, and whether it is in one of the risk zones.
-* Referral to safety resources.
-
 ## Tech Stack
 * Frontend: Next.js
 * Backend: FastAPI
