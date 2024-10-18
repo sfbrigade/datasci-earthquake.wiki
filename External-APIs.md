@@ -16,11 +16,4 @@ API Documentation: [https://dev.socrata.com/foundry/data.sfgov.org/j2bu-swwd](ht
 * This does not come from an API, it comes from the following link: [Tsunami Hazard Area (shapefiles)](https://www.conservation.ca.gov/cgs/Documents/Publications/Tsunami-Maps/CGS_Tsunami_Hazard_Area_for_Emergency_Planning.zip) 
 The .shp file is converted into a geojson. Since this is only updated every several years we can preprocess the geojson in our code one time (convert to geojson and crop to SF) or use an already preprocessed geojson. 
 
-## OpenCage
-* API Documentation: [https://opencagedata.com/api](https://opencagedata.com/api)
-* We are temporarily using a personal API key and will need an app-wide key. In process of obtaining this via app email address.
-
-## TBD: 
-* Confirm with Chase that we are using most up to date tsunami data
-* Request app API key for OpenCage using app email 
 
