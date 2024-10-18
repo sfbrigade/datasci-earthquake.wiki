@@ -102,7 +102,3 @@ All data of the Landslide Susceptibility Hazards Zones table from SFData. Contai
 | geometry         | geometry(multipolygon, 4326)   |                   | Defines neighborhood boundaries as multipolygon. geometries. |
 | update_timestamp | timestamp                      |                   | Timestamp of data load on our database.                                                           |
 
-
----
-## Visual Data Model
-![Data Model](https://github.com/agennadi/QS/blob/main/Data%20model%2010%2011.png)
