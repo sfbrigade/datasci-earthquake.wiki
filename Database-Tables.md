@@ -2,7 +2,7 @@
 * Quotes in description denotes text used by data source e.g. SFData
 
 ### soft_story_properties
-All data of the Soft Story table from SFData. Contains point geometries for properties. Used for spatial comparison to determine hazard zone overlaps.
+All data of the Soft Story table from SFData. 
 
 | Column Name      | Data Type                      | Constraints       | Description                                                |
 |------------------|--------------------------------|-------------------|------------------------------------------------------------|
@@ -24,7 +24,7 @@ All data of the Soft Story table from SFData. Contains point geometries for prop
 ---
 
 ### seismic_hazard_zones
-All data of the Seismic Hazard table from SFData. Contains multipolygon geometries defining seismic hazard areas.
+All data of the Seismic Hazard table from SFData. 
 
 | Column Name      | Data Type                      | Constraints       | Description                                                |
 |------------------|--------------------------------|-------------------|------------------------------------------------------------|
@@ -36,8 +36,8 @@ All data of the Seismic Hazard table from SFData. Contains multipolygon geometri
 ---
 
 ### tsunami_zones
-All data of the Tsunami Hazard table from conservation.ca.gov. Contains multipolygon geometries defining tsunami risk zones.
-Geometry data is ingested from conservation.ca.gov as PolygonZ but should be stored as MultiPolygon.
+All data of the Tsunami Hazard table from conservation.ca.gov. 
+
 
 | Column Name      | Data Type                      | Constraints       | Description                                                |
 |------------------|--------------------------------|-------------------|------------------------------------------------------------|
@@ -59,8 +59,7 @@ Geometry data is ingested from conservation.ca.gov as PolygonZ but should be sto
 
 
 ### liquefaction_zones
-All data of the Soil Liquefaction Hazard Zone table from SFData. Contains multipolygon geometries defining soil liquefaction zones as High (H) or Very High (VH) susceptibility.
-
+All data of the Soil Liquefaction Hazard Zone table from SFData. 
 | Column Name      | Data Type                      | Constraints       | Description                                                |
 |------------------|--------------------------------|-------------------|------------------------------------------------------------|
 | identifier       | integer                        | Primary Key       |                                                            |
@@ -74,7 +73,7 @@ All data of the Soil Liquefaction Hazard Zone table from SFData. Contains multip
 ---
 
 ### landslide_zones
-All data of the Landslide Susceptibility Hazards Zones table from SFData. Contains multipolygon geometries defining landslide risk zones.
+All data of the Landslide Susceptibility Hazards Zones table from SFData. 
 | Column Name      | Data Type                      | Constraints       | Description                                                |
 |------------------|--------------------------------|-------------------|------------------------------------------------------------|
 | identifier       | integer                        | Primary Key       |                                                            |
