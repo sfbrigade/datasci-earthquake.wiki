@@ -5,9 +5,9 @@
 [Datasets](./Datasets)
 
 [Architecture](./Architecture)
-  - [Backend (FastAPI)](./Backend)
-  - [Frontend (Next.js)](./Frontend)
-  - [Database (SQLAlchemy)](./Database)
+  - [Backend](./Backend)
+  - [Frontend](./Frontend)
+  - [Database](./Database)
 > * [Database Tables](./Database-Tables)
 
   
