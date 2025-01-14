@@ -7,9 +7,11 @@
 **Users**: Property owners, residents, and local government officials.
 
 ## Tech Stack
-* Frontend: Next.js (React)
+* Frontend: Next.js (React), Mapbox
 * Backend: Python, FastAPI, SQLAlchemy
 * Database: PostgreSQL 15 with geospatial extensions (PostGIS).
+* Containerization: Docker + Docker Compose.
+* Cloud Hosting: Vercel
 
 ## Onboarding References
 * [Slack channel](https://app.slack.com/client/T0431NL8C/C079Z8M1TNE)
