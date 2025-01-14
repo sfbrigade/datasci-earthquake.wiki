@@ -1,17 +1,15 @@
 # Overview
 
-Purpose of this project: Provide a platform for users to check if a property in San Francisco is a soft story building or located in a zone that can be potentially affected by tsunami and liquefaction.
+**Purpose** of this project: Provide a platform for users to check if a property in San Francisco is a soft story building or located in a zone that can be potentially affected by tsunami and liquefaction.
 
-Scope: Includes APIs for tsunami zones, liquefaction zones, and soft story building data. Displays the results on a web interface and updates data daily. In the future the website will report on additional disaster types (landslides, drought, extreme heat, etc.) and may even expand to other cities.
+**Scope**: Includes APIs for tsunami zones, liquefaction zones, and soft story building data. Displays the results on a web interface and updates data daily. In the future the website will report on additional disaster types (landslides, drought, extreme heat, etc.) and may even expand to other cities.
 
-Users: Property owners, residents, and local government officials.
+**Users**: Property owners, residents, and local government officials.
 
 ## Tech Stack
-* Frontend: Next.js
-* Backend: FastAPI
-* Database: Postgresql
-* ORM: SQLAlchemy
-
+* Frontend: Next.js (React)
+* Backend: Python, FastAPI, SQLAlchemy
+* Database: PostgreSQL 15 with geospatial extensions (PostGIS).
 
 ## Open Datasets
 * Data sources from SF Data:
