@@ -6,8 +6,11 @@
 
 [Architecture](./Architecture)
   - [Backend](./Backend)
+> * [FastAPI](./FastAPI)
+> * [ETL](./ETL)
   - [Frontend](./Frontend)
   - [Database](./Database)
 > * [Database Tables](./Database-Tables)
+> * [SQLAlchemy](./SQLAlchemy)
 
   
