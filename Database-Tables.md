@@ -72,15 +72,11 @@ All data of the Landslide Susceptibility Hazards Zones table from SFData.
 | Column Name      | Data Type                      | Constraints       | Description                                                |
 |------------------|--------------------------------|-------------------|------------------------------------------------------------|
 | identifier       | integer                        | Primary Key       |                                                            |
-| the_geom         | geometry(multipolygon, 4326)   |                   | Defines landslide zones as multipolygon geometries.         |
-| gridcode         | integer                        |                   | "Value used for visualization"                                                           |
+| geometry         | geometry(multipolygon, 4326)   |                   | Defines landslide zones as multipolygon geometries.        |
+| gridcode         | integer                        |                   | "Value used for visualization". Values 8, 9, 10 mean high hazard zones                                                            |
 | sum_shape        | float                          |                   | "Total sum of polygon shape"                                                           |
-| shape_length       | float                          |                   | "planar length of the poly"                                                           |
-| created_us       | string                          |                   | "user created data"                                                           |
-| created_da       | timestamp                          |                   | "The date the value for this column was created"                                                           |
-| last_edited       | string                          |                   | "The date the value for this column was edited"                                                           |
-| last_edi_1       | timestamp                          |                   | "Duplicate of the date the value for this column was edited"                                                           |
-| shape_Le_1       | float                          |                   | "Duplicate of planar length of the poly"                                                           |
+| shape_length     | float                          |                   | "planar length of the poly"                                                                                                                  |
+| shape_length_1   | float                          |                   | "Duplicate of planar length of the poly"                                                           |
 | shape_area       | float                          |                   |  "Planar area of the poly"                                                          |
 | update_timestamp | timestamp                      |                   | Timestamp of data load on our database.                                                           |
 
@@ -92,7 +88,7 @@ All data of the Landslide Susceptibility Hazards Zones table from SFData.
 | Column Name      | Data Type                      | Constraints       | Description                                                |
 |------------------|--------------------------------|-------------------|------------------------------------------------------------|
 | identifier       | integer                        | Primary Key       |                                                            |
-| neighborhood            | varchar                        |                   | Neighborhood name.                                          |
+| neighborhood     | varchar                        |                   | Neighborhood name.                                          |
 | geometry         | geometry(multipolygon, 4326)   |                   | Defines neighborhood boundaries as multipolygon. geometries. |
 | update_timestamp | timestamp                      |                   | Timestamp of data load on our database.                                                           |
 
