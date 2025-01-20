@@ -1,0 +1,1 @@
+Gist of creating a bounding box for San Francisco and checking that all soft-story property coordinates are inside it.  https://gist.github.com/AdamFinkle/6d373db6b7c0c90a522c32928d94bca3
