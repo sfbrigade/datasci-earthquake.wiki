@@ -22,9 +22,11 @@ A tolerance of 0.00001 degrees corresponds to approximately 1.11 meters at the e
 Any vertex within this threshold is removed or adjusted to create a less detailed, smoother geometry.
 
 #### Choice of spatial reference system (SRID)
-SRID 4326 refers to the WGS 84 spatial reference system, which is a globally-recognized standard for geographic coordinates (latitude and longitude). It is the default system used by most geospatial applications, APIs (e.g., Mapbox, Google Maps), and datasets.
+SRID 4326 refers to the WGS 84 spatial reference system, which is a globally-recognized standard for geographic coordinates (latitude and longitude). It is the default system used by most geospatial applications, APIs (e.g., Mapbox, Google Maps), and datasets. DataSF also [uses](https://datasf.gitbook.io/draft-publishing-standards/data-structure-and-formats/formats/location-coordinates) SRID 4326.
 
-Why Use SRID 4326?
+Note that the Tsunami Dataset originally uses SRID 3857 but is converted to 4326 in the ETL workflow. 
+
+#### Why Use SRID 4326?
 
 Global Compatibility: Most external GIS systems, APIs, and data sources (e.g., OpenStreetMap, Mapbox, or DataSF) use WGS 84 as their reference system.
 
