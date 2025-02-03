@@ -11,6 +11,6 @@
   - [Frontend](./Frontend)
   - [Database](./Database)
 > * [Database Tables](./Database-Tables)
-> * [SQLAlchemy](./SQLAlchemy)
+> * [Neon](./Neon)
 
   
