@@ -1,0 +1,1 @@
+In production, the database is hosted on [Neon](https://neon.tech/), a serverless PostgreSQL provider. The production database is connected to [Vercel](https://vercel.com/), where the frontend and serverless functions are hosted.
