@@ -1,4 +1,4 @@
-PostgreSQL runs in a dedicated Docker container with the following setup:
+For **local** development, we use PostgreSQL running in a Docker container with the following setup:
 
 - **Data Persistence**: Configured to use a Docker volume to retain database files between container restarts.
 
