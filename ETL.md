@@ -6,7 +6,7 @@ Gist of creating a bounding box for San Francisco and checking that all soft-sto
 
 The ETL on the live site is triggered weekly by the `etl_to_neon` GitHub Actions workflow. It can also be triggered manually.
 
-On your local machine, the ETL runs every time the backend container starts and, once that container is started, can be manually run with `docker exec -it datasci-earthquake-backend-1 python backend/etl/soft_story_properties_data_handler.py`.  Another option is to execute startup.sh if you want to re-load all tables.
+On your local machine, the ETL runs every time the backend container starts and, once that container is started, can be manually run with `docker exec -it datasci-earthquake-backend-1 python backend/etl/soft_story_properties_data_handler.py`.  Another option is to execute startup.sh if you want to re-load all the tables.
 
 **Note**: During this process, rows are compared by primary keys, and only new data is loaded into the database. However, this approach does not account for cases where existing data has changed.
 
